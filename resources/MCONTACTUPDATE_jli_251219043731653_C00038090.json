@@ -1,0 +1,88 @@
+{
+  "customer": {
+    "id": 42598,
+    "group_id": 62,
+    "email": "orders@kathykuohome.com",
+    "firstname": "Katherine",
+    "lastname": "Kuo",
+    "addresses": [
+      {
+        "region_id": 58,
+        "country_id": "US",
+        "street": [
+          "PO Box 38"
+        ],
+        "telephone": "888-908-2925",
+        "postcode": "30180",
+        "city": "Villa Rica",
+        "firstname": "Kathykuohome.com",
+        "lastname": "",
+        "default_billing": true,
+        "extension_attributes": {
+          "dynamics_address_id": "1002959"
+        },
+        "custom_attributes": [
+          {
+            "attribute_code": "target_address_id",
+            "value": "C00038090"
+          }
+        ]
+      },
+      {
+        "region_id": 133,
+        "country_id": "US",
+        "street": [
+          "2411 Schirra Place"
+        ],
+        "telephone": "888-888-8888",
+        "postcode": "27263",
+        "city": "High Point",
+        "firstname": "Kathykuohome.com",
+        "lastname": "",
+        "default_shipping": true,
+        "extension_attributes": {
+          "dynamics_address_id": "2003243"
+        },
+        "custom_attributes": [
+          {
+            "attribute_code": "target_address_id",
+            "value": "C00038090"
+          }
+        ]
+      }
+    ],
+    "extension_attributes": {
+      "company_attributes": {
+        "customer_id": 42598,
+        "company_id": 42010
+      },
+      "new_website_access": "1"
+    },
+    "custom_attributes": [
+      {
+        "attribute_code": "target_customer_id",
+        "value": "C00038090"
+      },
+      {
+        "attribute_code": "net_terms_id",
+        "value": "NET30"
+      },
+      {
+        "attribute_code": "shipping_payment_type",
+        "value": "Third_Party"
+      },
+      {
+        "attribute_code": "target_salesperson_id",
+        "value": "CALLISON"
+      },
+      {
+        "attribute_code": "parent_customer_id",
+        "value": "1009866"
+      },
+      {
+        "attribute_code": "customer_discount_group",
+        "value": "SWATCH_SP"
+      }
+    ]
+  }
+}

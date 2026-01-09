@@ -1,0 +1,2 @@
+CustId,CompName,ContactId,CEmail,FName,LName,SPCode,PriceGrp,TargetNTId,SPaymentType,DiscGrp,BStreet,BStreet2,BCity,BState,BCountry,BPostCode,SStreet,SStreet2,SCity,SState,SCountry,SPostCode,Phone,NewWebsiteAccess,CLimit
+3000032,Ayush's CreditCardTest,C30000045,ayush@klm.com,ayush credit card,test,TROBERTS,SILVER,CC3,Prepaid,20OFF,1800 cherokee pkwy,,Acworth,GA,US,30102,1800 cherokee pkwy,,Acworth,GA,US,30102,111-111-1111,1,
